@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Submit Manuscript - ABHIJYOT INTERNATIONAL JOURNAL</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    referrerpolicy="no-referrer"
+  />
+
+  <style>
+    /* Same styles as signup.html */
+    .no-select {
+      -webkit-user-select: none;
+      -moz-user-select: none;
+      -ms-user-select: none;
+      user-select: none;
+    }
+    @keyframes spin-slow {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    .animate-spin-slow {
+      animation: spin-slow 20s linear infinite;
+    }
+    .file-upload-box {
+        border: 2px dashed #a0aec0; /* Tailwind gray-400 */
+        background-color: #edf2f7; /* Tailwind gray-100 */
+        padding: 1rem;
+        text-align: center;
+        cursor: pointer;
+        transition: all 0.2s ease-in-out;
+    }
+    .file-upload-box:hover {
+        border-color: #4a5568; /* Tailwind gray-600 */
+        background-color: #e2e8f0; /* Tailwind gray-200 */
+    }
+    .file-upload-box input[type="file"] {
+        display: none;
+    }
+  </style>
+</head>
+<body class="antialiased font-sans bg-[#f1faee]">
+
+  <div class="relative w-full">
+    <div class="relative w-full h-[320px] flex items-center justify-center text-center">
+      <video
+        class="absolute top-0 left-0 w-full h-full object-cover z-0"
+        src="/v1.mp4"
+        autoplay
+        loop
+        muted
+        playsinline
+      ></video>
+      <div class="absolute inset-0 bg-black/60 z-10"></div>
+      <div class="relative z-20 text-white p-6 backdrop-blur-sm bg-black/40 rounded-xl border border-white/30 shadow-2xl">
+        <img
+          src="/w2.jpeg"
+          alt="Journal Logo"
+          class="mx-auto mb-4 w-24 h-24 object-contain rounded-full border-4 border-white shadow-xl"
+          onerror="this.onerror=null;this.src='https://placehold.co/96x96/457b9d/ffffff?text=Logo';"
+        />
+        <h1 class="text-3xl md:text-4xl font-extrabold mb-2 tracking-wider text-[#FFD700]">
+          ABHIJYOT INTERNATIONAL JOURNAL
+        </h1>
+        <div class="mt-4 text-xs md:text-base font-medium opacity-80">
+          <span class="mr-4 md:mr-6 p-1 border-r border-white/50">YEAR: 2025</span>
+          <span>ISSN: XXXX-XXXX</span>
+        </div>
+      </div>
+    </div>
+    
+    <header class="w-full bg-[#1d3557] shadow-2xl sticky top-0 z-50">
+        <div class="container mx-auto flex items-center justify-between py-3 px-6 md:px-10 gap-6">
+            <h2 class="text-xl font-bold text-white">Submit New Manuscript</h2>
+            <nav class="flex items-center gap-4">
+                <a href="author_dashboard.html" class="no-select"><button class="px-4 py-2 font-semibold rounded-lg transition-colors duration-200 shadow-md bg-[#FFD700] text-black hover:bg-[#E6B800]">MY DASHBOARD</button></a>
+                <a href="login.html"><button class="px-4 py-2 font-semibold rounded-lg transition-colors duration-200 shadow-md bg-[#f1faee] text-[#1d3557] hover:bg-[#e0f7f4]">LOGOUT</button></a>
+            </nav>
+        </div>
+    </header>
+  </div>
+
+  <main class="py-12 bg-[#f1faee]">
+    <div class="container mx-auto max-w-3xl px-4 md:px-6">
+
+        <h1 class="text-3xl md:text-4xl font-extrabold text-[#1d3557] mb-8 text-center">
+            <i class="fa-solid fa-cloud-arrow-up mr-2"></i> Submit Your Paper
+        </h1>
+
+        <div class="bg-white p-6 md:p-10 rounded-xl shadow-2xl border-t-4 border-[#373757]">
+            
+            <form class="space-y-6">
+
+                <div>
+                    <label for="paperTitle" class="block text-lg font-semibold text-gray-700 mb-2">
+                        <i class="fa-solid fa-heading mr-2 text-[#FFD700]"></i> Paper Title <span class="text-red-500">*</span>
+                    </label>
+                    <input type="text" id="paperTitle" name="paperTitle" required
+                           class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#373757] focus:outline-none"
+                           placeholder="Enter your paper's title">
+                </div>
+
+                <div>
+                    <label for="authorName" class="block text-lg font-semibold text-gray-700 mb-2">
+                        <i class="fa-solid fa-user mr-2 text-[#FFD700]"></i> Author Name <span class="text-red-500">*</span>
+                    </label>
+                    <input type="text" id="authorName" name="authorName" required
+                           class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#373757] focus:outline-none"
+                           placeholder="Full Name of the Author">
+                </div>
+
+                <div>
+                    <label for="registrationId" class="block text-lg font-semibold text-gray-700 mb-2">
+                        <i class="fa-solid fa-hashtag mr-2 text-[#FFD700]"></i> Registration ID (Paper ID)
+                    </label>
+                    <input type="text" id="registrationId" name="registrationId" readonly
+                           class="w-full p-3 border border-gray-200 bg-gray-50 rounded-lg cursor-not-allowed"
+                           value="Auto-generated after submission">
+                    <p class="text-sm text-gray-500 mt-1">This ID will be generated once your paper is submitted.</p>
+                </div>
+
+                <div>
+                    <label for="orcidId" class="block text-lg font-semibold text-gray-700 mb-2">
+                        <i class="fa-brands fa-orcid mr-2 text-[#FFD700]"></i> ORCID iD
+                    </label>
+                    <input type="text" id="orcidId" name="orcidId"
+                           class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#373757] focus:outline-none"
+                           placeholder="e.g., 0000-0002-1825-0097">
+                    <p class="text-sm text-gray-500 mt-1">Optional, but highly recommended for author identification.</p>
+                </div>
+
+                <div>
+                    <label for="designation" class="block text-lg font-semibold text-gray-700 mb-2">
+                        <i class="fa-solid fa-briefcase mr-2 text-[#FFD700]"></i> Designation <span class="text-red-500">*</span>
+                    </label>
+                    <input type="text" id="designation" name="designation" required
+                           class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#373757] focus:outline-none"
+                           placeholder="e.g., Assistant Professor, Research Scholar">
+                </div>
+
+                <div>
+                    <label for="institute" class="block text-lg font-semibold text-gray-700 mb-2">
+                        <i class="fa-solid fa-building mr-2 text-[#FFD700]"></i> Institute <span class="text-red-500">*</span>
+                    </label>
+                    <input type="text" id="institute" name="institute" required
+                           class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#373757] focus:outline-none"
+                           placeholder="e.g., Indian Institute of Technology Delhi">
+                </div>
+
+                <div>
+                    <label for="address" class="block text-lg font-semibold text-gray-700 mb-2">
+                        <i class="fa-solid fa-location-dot mr-2 text-[#FFD700]"></i> Full Address <span class="text-red-500">*</span>
+                    </label>
+                    <textarea id="address" name="address" rows="3" required
+                              class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#373757] focus:outline-none"
+                              placeholder="Enter your full residential or institutional address"></textarea>
+                </div>
+
+                <div>
+                    <label for="abstract" class="block text-lg font-semibold text-gray-700 mb-2">
+                        <i class="fa-solid fa-paragraph mr-2 text-[#FFD700]"></i> Abstract <span class="text-red-500">*</span>
+                    </label>
+                    <textarea id="abstract" name="abstract" rows="6" required
+                              class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#373757] focus:outline-none"
+                              placeholder="Provide a concise summary of your paper"></textarea>
+                </div>
+
+                <div>
+                    <label for="keywords" class="block text-lg font-semibold text-gray-700 mb-2">
+                        <i class="fa-solid fa-key mr-2 text-[#FFD700]"></i> Keywords <span class="text-red-500">*</span>
+                    </label>
+                    <input type="text" id="keywords" name="keywords" required
+                           class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#373757] focus:outline-none"
+                           placeholder="Comma-separated keywords, e.g., Deep Learning, AI, Image Processing">
+                </div>
+
+                <div>
+                    <label for="paperWordFile" class="block text-lg font-semibold text-gray-700 mb-2">
+                        <i class="fa-solid fa-file-word mr-2 text-[#FFD700]"></i> Upload Paper (Word File) <span class="text-red-500">*</span>
+                    </label>
+                    <label class="file-upload-box block rounded-lg transition" for="paperWordFile">
+                        <i class="fa-solid fa-upload text-gray-600 text-3xl mb-2"></i>
+                        <p class="text-gray-700 font-medium">Drag & drop your Word file here, or click to browse</p>
+                        <span id="paperWordFileName" class="text-sm text-gray-500 mt-1 block">No file chosen</span>
+                        <input type="file" id="paperWordFile" name="paperWordFile" accept=".doc,.docx" required>
+                    </label>
+                </div>
+
+                <div>
+                    <label for="paperPDFFile" class="block text-lg font-semibold text-gray-700 mb-2">
+                        <i class="fa-solid fa-file-pdf mr-2 text-[#FFD700]"></i> Upload Paper (PDF File) <span class="text-red-500">*</span>
+                    </label>
+                    <label class="file-upload-box block rounded-lg transition" for="paperPDFFile">
+                        <i class="fa-solid fa-upload text-gray-600 text-3xl mb-2"></i>
+                        <p class="text-gray-700 font-medium">Drag & drop your PDF file here, or click to browse</p>
+                        <span id="paperPDFFileName" class="text-sm text-gray-500 mt-1 block">No file chosen</span>
+                        <input type="file" id="paperPDFFile" name="paperPDFFile" accept=".pdf" required>
+                    </label>
+                </div>
+
+                <div>
+                    <label for="copyrightFile" class="block text-lg font-semibold text-gray-700 mb-2">
+                        <i class="fa-solid fa-copyright mr-2 text-[#FFD700]"></i> Upload Copyright Form
+                    </label>
+                    <label class="file-upload-box block rounded-lg transition" for="copyrightFile">
+                        <i class="fa-solid fa-file-contract text-gray-600 text-3xl mb-2"></i>
+                        <p class="text-gray-700 font-medium">Drag & drop copyright form, or click to browse (PDF/Image)</p>
+                        <span id="copyrightFileName" class="text-sm text-gray-500 mt-1 block">No file chosen</span>
+                        <input type="file" id="copyrightFile" name="copyrightFile" accept=".pdf,.jpg,.jpeg,.png">
+                    </label>
+                    <p class="text-sm text-gray-500 mt-1">Please download, sign, and upload the copyright form.</p>
+                </div>
+
+                <div>
+                    <label for="plagiarismReport" class="block text-lg font-semibold text-gray-700 mb-2">
+                        <i class="fa-solid fa-file-shield mr-2 text-[#FFD700]"></i> Upload Plagiarism Report
+                    </label>
+                    <label class="file-upload-box block rounded-lg transition" for="plagiarismReport">
+                        <i class="fa-solid fa-shield-alt text-gray-600 text-3xl mb-2"></i>
+                        <p class="text-gray-700 font-medium">Drag & drop plagiarism report, or click to browse (PDF)</p>
+                        <span id="plagiarismFileName" class="text-sm text-gray-500 mt-1 block">No file chosen</span>
+                        <input type="file" id="plagiarismReport" name="plagiarismReport" accept=".pdf">
+                    </label>
+                    <p class="text-sm text-gray-500 mt-1">Optional, but recommended if available (e.g., Turnitin report).</p>
+                </div>
+
+                <div>
+                    <label for="references" class="block text-lg font-semibold text-gray-700 mb-2">
+                        <i class="fa-solid fa-book mr-2 text-[#FFD700]"></i> References
+                    </label>
+                    <textarea id="references" name="references" rows="8"
+                              class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#373757] focus:outline-none"
+                              placeholder="List all references cited in your paper (e.g., APA, MLA format)"></textarea>
+                    <p class="text-sm text-gray-500 mt-1">Ensure references are correctly formatted.</p>
+                </div>
+
+
+                <button type="submit" class="w-full py-3 bg-[#373757] text-white font-semibold rounded-xl shadow-lg hover:bg-[#2c2c50] transition-colors focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-[#373757]">
+                    <i class="fa-solid fa-paper-plane mr-2"></i> Submit Manuscript
+                </button>
+            </form>
+
+        </div>
+
+    </div>
+  </main>
+
+
+  <script>
+
+    // JavaScript to display chosen file names
+    document.addEventListener('DOMContentLoaded', () => {
+        const fileInputs = [
+            { id: 'paperWordFile', displayId: 'paperWordFileName' },
+            { id: 'paperPDFFile', displayId: 'paperPDFFileName' },
+            { id: 'copyrightFile', displayId: 'copyrightFileName' },
+            { id: 'plagiarismReport', displayId: 'plagiarismFileName' }
+        ];
+
+        fileInputs.forEach(item => {
+            const input = document.getElementById(item.id);
+            const display = document.getElementById(item.displayId);
+
+            if (input && display) {
+                input.addEventListener('change', (event) => {
+                    if (event.target.files.length > 0) {
+                        display.textContent = event.target.files[0].name;
+                    } else {
+                        display.textContent = 'No file chosen';
+                    }
+                });
+            }
+        });
+    });
+  </script>
+
+</body>
+</html>
