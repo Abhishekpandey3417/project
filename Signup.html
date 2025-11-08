@@ -236,37 +236,63 @@
           <div class="w-full max-w-md bg-white rounded-3xl shadow-2xl p-8 md:p-10">
             <h2 class="text-2xl font-bold text-[#373757] mb-6 text-center">Sign Up</h2>
             <form class="space-y-6">
+              
               <div class="relative">
                 <span class="absolute top-3 left-3 text-gray-400">
                     <i class="fa-solid fa-user"></i>
                 </span>
-                <input placeholder="Full Name" required class="w-full pl-10 pr-4 py-3 border rounded-xl focus:ring-2 focus:ring-[#373757] focus:outline-none transition" type="text">
+                <input placeholder="Your Name" required class="w-full pl-10 pr-4 py-3 border rounded-xl focus:ring-2 focus:ring-[#373757] focus:outline-none transition" type="text" id="yourName">
               </div>
+
               <div class="relative">
                 <span class="absolute top-3 left-3 text-gray-400">
                     <i class="fa-solid fa-envelope"></i>
                 </span>
-                <input placeholder="Email" required class="w-full pl-10 pr-4 py-3 border rounded-xl focus:ring-2 focus:ring-[#373757] focus:outline-none transition" type="email">
+                <input placeholder="Email" required class="w-full pl-10 pr-4 py-3 border rounded-xl focus:ring-2 focus:ring-[#373757] focus:outline-none transition" type="email" id="email">
               </div>
+
+              <div class="relative">
+                <span class="absolute top-3 left-3 text-gray-400">
+                    <i class="fa-solid fa-phone"></i>
+                </span>
+                <input placeholder="Mobile No. (10 digits)" required class="w-full pl-10 pr-4 py-3 border rounded-xl focus:ring-2 focus:ring-[#373757] focus:outline-none transition" type="tel" pattern="[0-9]{10}" maxlength="10" id="mobileNo">
+              </div>
+
+              <div class="relative">
+                <span class="absolute top-3 left-3 text-gray-400">
+                    <i class="fa-solid fa-house"></i>
+                </span>
+                <textarea placeholder="Residential Address" required class="w-full pl-10 pr-4 py-3 border rounded-xl focus:ring-2 focus:ring-[#373757] focus:outline-none transition" rows="2" id="residentialAddress"></textarea>
+              </div>
+
+              <div class="relative">
+                <span class="absolute top-3 left-3 text-gray-400">
+                    <i class="fa-solid fa-id-card"></i>
+                </span>
+                <input placeholder="Aadhar No. (12 digits)" required class="w-full pl-10 pr-4 py-3 border rounded-xl focus:ring-2 focus:ring-[#373757] focus:outline-none transition" type="text" pattern="[0-9]{12}" maxlength="12" id="aadhar">
+              </div>
+              
               <div class="relative">
                 <span class="absolute top-3 left-3 text-gray-400">
                     <i class="fa-solid fa-lock"></i>
                 </span>
-                <input placeholder="Password" required class="w-full pl-10 pr-4 py-3 border rounded-xl focus:ring-2 focus:ring-[#373757] focus:outline-none transition" type="password">
+                <input placeholder="Password" required class="w-full pl-10 pr-4 py-3 border rounded-xl focus:ring-2 focus:ring-[#373757] focus:outline-none transition" type="password" id="password">
               </div>
-               <div class="relative">
+               
+              <div class="relative">
                 <span class="absolute top-3 left-3 text-gray-400">
                     <i class="fa-solid fa-lock"></i>
                 </span>
-                <input placeholder="Confirm Password" required class="w-full pl-10 pr-4 py-3 border rounded-xl focus:ring-2 focus:ring-[#373757] focus:outline-none transition" type="password">
+                <input placeholder="Confirm Password" required class="w-full pl-10 pr-4 py-3 border rounded-xl focus:ring-2 focus:ring-[#373757] focus:outline-none transition" type="password" id="confirmPassword">
               </div>
+
               <button type="submit" class="w-full py-3 bg-[#373757] text-white font-semibold rounded-xl shadow-lg hover:bg-[#2c2c50] transition-colors focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-[#373757]">
-                Create Account
+                Register
               </button>
             </form>
             <div class="mt-6 text-center text-sm">
               <p class="text-gray-600">
-                Already have an account? <a class="text-[#373757] font-semibold hover:underline" href="/login.html">Login</a>
+                Already have an account? <a class="text-[#373757] font-semibold hover:underline" href="login.html">Login</a>
               </p>
             </div>
           </div>

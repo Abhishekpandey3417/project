@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Current Issue - ABHIJYOT INTERNATIONAL JOURNAL</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        /* Custom styles for the icons to render properly from Lucide CDN */
+        .lucide {
+            display: inline-block;
+        }
+    </style>
+</head>
+<body>
+     <header class="w-full bg-[#1d3557] shadow-2xl sticky top-0 z-50">
+    <div class="container mx-auto flex items-center justify-between py-3 px-6 md:px-10 gap-6">
+
+      <nav id="main-nav" class="hidden md:flex items-center gap-4 md:gap-6 flex-wrap">
+        <a href="DashboardLayout.html" class="no-select"><button class="px-4 py-2 font-semibold rounded-lg transition-colors duration-200 shadow-md bg-[#373757] hover:bg-[#2a2a44] text-white">DASHBOARD</button></a>
+        <a href="CurrentIssuesPages.html" class="no-select"><button class="px-4 py-2 font-semibold rounded-lg transition-colors duration-200 shadow-md bg-[#FFD700] text-black hover:bg-[#E6B800]">CURRENT ISSUE</button></a>
+        
+        <div class="relative flex items-center dropdown-item">
+          <button type="button" class="cursor-pointer font-medium text-white px-3 py-2 rounded-lg hover:bg-white/20 flex items-center gap-1 transition-colors dropdown-toggle">
+            About <svg class="w-4 h-4 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </button>
+          <div class="absolute top-full left-0 mt-2 w-56 bg-white text-gray-800 border border-gray-200 rounded-lg shadow-lg z-50 transition-all duration-200 opacity-0 invisible -translate-y-2 dropdown-menu">
+            <ul class="flex flex-col p-2">
+              <li><a href="AboutJournal.html" class="block px-3 py-2 rounded-md hover:bg-gray-100 text-sm transition-colors">About Journal</a></li>
+              <li><a href="WhyJournal.html" class="block px-3 py-2 rounded-md hover:bg-gray-100 text-sm transition-colors">Why Journal</a></li>
+              <li><a href="MissionVission.html" class="block px-3 py-2 rounded-md hover:bg-gray-100 text-sm transition-colors">Mission & Vision</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="relative flex items-center dropdown-item">
+          <button type="button" class="cursor-pointer font-medium text-white px-3 py-2 rounded-lg hover:bg-white/20 flex items-center gap-1 transition-colors dropdown-toggle">
+            Committee <svg class="w-4 h-4 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </button>
+          <div class="absolute top-full left-0 mt-2 w-56 bg-white text-gray-800 border border-gray-200 rounded-lg shadow-lg z-50 transition-all duration-200 opacity-0 invisible -translate-y-2 dropdown-menu">
+            <ul class="flex flex-col p-2">
+              <li><a href="EditorialBoardCommitte.html" class="block px-3 py-2 rounded-md hover:bg-gray-100 text-sm transition-colors">Editorial-Board</a></li>
+              <li><a href="AdvisoryBoardCommitte.html" class="block px-3 py-2 rounded-md hover:bg-gray-100 text-sm transition-colors">Advisory-Board</a></li>
+              <li><a href="ReviewerBoardCommitte.html" class="block px-3 py-2 rounded-md hover:bg-gray-100 text-sm transition-colors">Reviewer-Board</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="relative flex items-center dropdown-item">
+          <button type="button" class="cursor-pointer font-medium text-white px-3 py-2 rounded-lg hover:bg-white/20 flex items-center gap-1 transition-colors dropdown-toggle">
+            Archives <svg class="w-4 h-4 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </button>
+          <div class="absolute top-full left-0 mt-2 w-56 bg-white text-gray-800 border border-gray-200 rounded-lg shadow-lg z-50 transition-all duration-200 opacity-0 invisible -translate-y-2 dropdown-menu">
+            <ul class="flex flex-col p-2">
+              <li><a href="CurrentIssue.html" class="block px-3 py-2 rounded-md hover:bg-gray-100 text-sm transition-colors">Current Issue</a></li>
+              <li><a href="PastIssue.html" class="block px-3 py-2 rounded-md hover:bg-gray-100 text-sm transition-colors">Past Issue</a></li>
+              <li><a href="SpecialIssue.html" class="block px-3 py-2 rounded-md hover:bg-gray-100 text-sm transition-colors">Special Issue</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="relative flex items-center dropdown-item">
+          <button type="button" class="cursor-pointer font-medium text-white px-3 py-2 rounded-lg hover:bg-white/20 flex items-center gap-1 transition-colors dropdown-toggle">
+            For Authors <svg class="w-4 h-4 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </button>
+          <div class="absolute top-full left-0 mt-2 w-56 bg-white text-gray-800 border border-gray-200 rounded-lg shadow-lg z-50 transition-all duration-200 opacity-0 invisible -translate-y-2 dropdown-menu">
+            <ul class="flex flex-col p-2">
+              <li><a href="PublicationEthics.html" class="block px-3 py-2 rounded-md hover:bg-gray-100 text-sm transition-colors">Publication Ethics</a></li>
+              <li><a href="PeerReviewedAndPlagiarism.html" class="block px-3 py-2 rounded-md hover:bg-gray-100 text-sm transition-colors">Peer review &amp; Plagiarism</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="relative flex items-center dropdown-item">
+          <button type="button" class="cursor-pointer font-medium text-white px-3 py-2 rounded-lg hover:bg-white/20 flex items-center gap-1 transition-colors dropdown-toggle">
+            Policies <svg class="w-4 h-4 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </button>
+          <div class="absolute top-full left-0 mt-2 w-56 bg-white text-gray-800 border border-gray-200 rounded-lg shadow-lg z-50 transition-all duration-200 opacity-0 invisible -translate-y-2 dropdown-menu">
+            <ul class="flex flex-col p-2">
+              <li><a href="PublicationCharges.html" class="block px-3 py-2 rounded-md hover:bg-gray-100 text-sm transition-colors">Publication Charges</a></li>
+              <li><a href="ContentPolicy.html" class="block px-3 py-2 rounded-md hover:bg-gray-100 text-sm transition-colors">Content Policy</a></li>
+              <li><a href="PrivacyPolicy.html" class="block px-3 py-2 rounded-md hover:bg-gray-100 text-sm transition-colors">Privacy Policy</a></li>
+              <li><a href="SubmitManuscript.html" class="block px-3 py-2 rounded-md hover:bg-gray-100 text-sm transition-colors">Submit Manuscript</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-2 ml-2">
+          <a href="contact.html"><button class="px-4 py-2 font-semibold rounded-lg transition-colors duration-200 shadow-md bg-[#f1faee] text-[#1d3557] hover:bg-[#e0f7f4]">CONTACT US</button></a>
+          <a href="login.html"><button class="px-4 py-2 font-semibold rounded-lg transition-colors duration-200 shadow-md bg-[#f1faee] text-[#1d3557] hover:bg-[#e0f7f4]">LOGIN</button></a>
+          <a href="Signup.html"><button class="px-4 py-2 font-semibold rounded-lg transition-colors duration-200 shadow-md bg-[#f1faee] text-[#1d3557] hover:bg-[#e0f7f4]">SIGNUP</button></a>
+        </div>
+      </nav>
+
+      <div class="flex items-center gap-4">
+        <div class="hidden md:block">
+          <div class="flex items-center bg-white rounded-xl shadow-md overflow-hidden ring-1 ring-[#457b9d]/50 -mt-20">
+            <input type="text" placeholder="Search journal..." class="px-3 py-1.5 text-gray-800 text-sm focus:outline-none w-36 lg:w-56 bg-transparent" />
+            <button class="bg-[#457b9d] h-full p-2 text-white hover:bg-[#1d3557] transition-colors" aria-label="Search">
+              <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+          </div>
+        </div>
+        <a href="profile">
+          <div class="w-10 h-10 rounded-full bg-[#FFD700] text-[#1d3557] flex items-center justify-center shadow-md hover:bg-[#E6B800] transition-colors cursor-pointer -mt-20">
+            <i class="fa-solid fa-user text-[1.05rem]"></i>
+          </div>
+        </a>
+        <button id="mobile-menu-btn" class="md:hidden p-2 rounded text-white hover:bg-white/20 transition-colors">
+          <i id="mobile-menu-icon" class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="md:hidden bg-[#1d3557] text-white shadow-inner hidden">
+      <div class="px-4 pt-4 pb-6 space-y-3">
+        <a href="admin" class="block"><button class="w-full text-left px-3 py-2 font-semibold rounded-lg bg-[#373757] hover:bg-[#2a2a44] text-white">DASHBOARD</button></a>
+        <a href="current-issue" class="block"><button class="w-full text-left px-3 py-2 font-semibold rounded-lg bg-[#FFD700] hover:bg-[#E6B800] text-black">CURRENT ISSUE</button></a>
+        
+        <div class="mobile-collapsible">
+          <button class="w-full text-left px-3 py-2 flex items-center justify-between font-medium rounded-lg hover:bg-white/10">About <i class="fa-solid fa-chevron-down"></i></button>
+          <div class="pl-3 mt-2 hidden mobile-submenu">
+            <a href="AboutJournal.html" class="block px-3 py-2 rounded-md hover:bg-gray-100/10 text-sm">About Journal</a>
+            <a href="WhyJournal.html" class="block px-3 py-2 rounded-md hover:bg-gray-100/10 text-sm">Why Journal</a>
+            <a href="MissionVission.html" class="block px-3 py-2 rounded-md hover:bg-gray-100/10 text-sm">Mission &amp; Vision</a>
+          </div>
+        </div>
+        <div class="mobile-collapsible">
+          <button class="w-full text-left px-3 py-2 flex items-center justify-between font-medium rounded-lg hover:bg-white/10">Committee <i class="fa-solid fa-chevron-down"></i></button>
+          <div class="pl-3 mt-2 hidden mobile-submenu">
+            <a href="EditorialBoardCommitte.html" class="block px-3 py-2 rounded-md hover:bg-gray-100/10 text-sm">Editorial-Board</a>
+            <a href="advisory-board" class="block px-3 py-2 rounded-md hover:bg-gray-100/10 text-sm">Advisory-Board</a>
+            <a href="reviewer-board" class="block px-3 py-2 rounded-md hover:bg-gray-100/10 text-sm">Reviewer-Board</a>
+          </div>
+        </div>
+        <div class="mobile-collapsible">
+          <button class="w-full text-left px-3 py-2 flex items-center justify-between font-medium rounded-lg hover:bg-white/10">Archives <i class="fa-solid fa-chevron-down"></i></button>
+          <div class="pl-3 mt-2 hidden mobile-submenu">
+            <a href="current-issue" class="block px-3 py-2 rounded-md hover:bg-gray-100/10 text-sm">Current Issue</a>
+            <a href="past-issue" class="block px-3 py-2 rounded-md hover:bg-gray-100/10 text-sm">Past Issue</a>
+            <a href="special-issue" class="block px-3 py-2 rounded-md hover:bg-gray-100/10 text-sm">Special Issue</a>
+          </div>
+        </div>
+        <div class="mobile-collapsible">
+          <button class="w-full text-left px-3 py-2 flex items-center justify-between font-medium rounded-lg hover:bg-white/10">For Authors <i class="fa-solid fa-chevron-down"></i></button>
+          <div class="pl-3 mt-2 hidden mobile-submenu">
+            <a href="publication-ethics" class="block px-3 py-2 rounded-md hover:bg-gray-100/10 text-sm">Publication Ethics</a>
+            <a href="peer-review-and-plagiarism" class="block px-3 py-2 rounded-md hover:bg-gray-100/10 text-sm">Peer review &amp; Plagiarism</a>
+          </div>
+        </div>
+        <div class="mobile-collapsible">
+          <button class="w-full text-left px-3 py-2 flex items-center justify-between font-medium rounded-lg hover:bg-white/10">Policies <i class="fa-solid fa-chevron-down"></i></button>
+          <div class="pl-3 mt-2 hidden mobile-submenu">
+            <a href="PublicationCharges.html" class="block px-3 py-2 rounded-md hover:bg-gray-100/10 text-sm">Publication Charges</a>
+            <a href="ContentPolicy.html" class="block px-3 py-2 rounded-md hover:bg-gray-100/10 text-sm">Content Policy</a>
+            <a href="PrivacyPolicy.html" class="block px-3 py-2 rounded-md hover:bg-gray-100/10 text-sm">Privacy Policy</a>
+            <a href="SubmitManuscript.html" class="block px-3 py-2 rounded-md hover:bg-gray-100/10 text-sm">Submit Manuscript</a>
+          </div>
+        </div>
+        <div class="pt-2 flex gap-2">
+          <a href="contact" class="flex-1"><button class="w-full px-3 py-2 font-semibold rounded-lg bg-[#f1faee] text-[#1d3557] hover:bg-[#e0f7f4]">CONTACT US</button></a>
+          <a href="login" class="flex-1"><button class="w-full px-3 py-2 font-semibold rounded-lg bg-[#f1faee] text-[#1d3557] hover:bg-[#e0f7f4]">LOGIN</button></a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+<div class="max-w-5xl mx-auto py-12 px-6">
+    <h1 class="text-3xl md:text-4xl font-bold text-center text-gray-800 mb-3">
+        Current Issue
+    </h1>
+
+    <h2 class="text-xl md:text-2xl text-center font-semibold text-gray-700 mb-6">
+        ABHIJYOT INTERNATIONAL JOURNAL <br>
+        <span class="text-sm font-medium text-gray-500">
+            Volume I, Issue I (October 2025)
+        </span>
+    </h2>
+
+    <p class="text-center text-gray-600 max-w-3xl mx-auto mb-10">
+        Explore the latest research articles published in
+        <span class="font-semibold">ABHIJYOT INTERNATIONAL Journal</span>.
+        This issue reflects contemporary advancements and peer-reviewed studies
+        across multiple disciplines.
+    </p>
+
+    <div class="flex justify-center gap-6 mb-12 flex-wrap">
+        <a
+            href="/cover-page.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="relative w-56 h-28 flex items-center justify-center rounded-2xl overflow-hidden shadow-lg group"
+            style="
+                background-image: url('/logos/tut1.avif');
+                background-size: cover;
+                background-position: center;
+            "
+        >
+            <div class="absolute inset-0 bg-black/40 group-hover:bg-black/30 transition"></div>
+            <div class="relative flex flex-col items-center text-white font-semibold text-lg">
+                <i data-lucide="download" class="lucide w-5 h-5 mb-1"></i>
+                Cover Page
+            </div>
+        </a>
+
+        <a
+            href="/index.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="relative w-56 h-28 flex items-center justify-center rounded-2xl overflow-hidden shadow-lg group"
+            style="
+                background-image: url('/logos/tut2.avif');
+                background-size: cover;
+                background-position: center;
+            "
+        >
+            <div class="absolute inset-0 bg-black/40 group-hover:bg-black/30 transition"></div>
+            <div class="relative flex flex-col items-center text-white font-semibold text-lg">
+                <i data-lucide="download" class="lucide w-5 h-5 mb-1"></i>
+                Index
+            </div>
+        </a>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <div class="shadow-lg hover:shadow-xl transition rounded-2xl border border-gray-200 bg-white">
+            <div class="p-6"> <h3 class="text-xl font-semibold text-gray-900"> The Role of AI in Modern Education
+                </h3>
+                <p class="text-sm text-gray-500">Dr. Abhishek Kumar Pandey, Prof. Meera Sharma</p>
+            </div>
+            <div class="p-6 pt-0"> <p class="text-gray-700 mb-4">This paper explores the impact of artificial intelligence in transforming the teaching-learning process and its future implications.</p>
+                <a
+                    href="/S1.pdf"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="text-indigo-600 font-medium hover:underline"
+                >
+                    📄 Read Full Article
+                </a>
+            </div>
+        </div>
+        
+        <div class="shadow-lg hover:shadow-xl transition rounded-2xl border border-gray-200 bg-white">
+            <div class="p-6"> <h3 class="text-xl font-semibold text-gray-900"> Climate Change and Sustainable Development
+                </h3>
+                <p class="text-sm text-gray-500">Dr. Rajiv Gupta</p>
+            </div>
+            <div class="p-6 pt-0"> <p class="text-gray-700 mb-4">An analysis of global climate challenges and pathways towards sustainable solutions.</p>
+                <a
+                    href="/R-5.pdf"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="text-indigo-600 font-medium hover:underline"
+                >
+                    📄 Read Full Article
+                </a>
+            </div>
+        </div>
+        
+        <div class="shadow-lg hover:shadow-xl transition rounded-2xl border border-gray-200 bg-white">
+            <div class="p-6"> <h3 class="text-xl font-semibold text-gray-900"> Digital Transformation in Healthcare
+                </h3>
+                <p class="text-sm text-gray-500">Dr. Aarti Verma, Dr. Mohit Singh</p>
+            </div>
+            <div class="p-6 pt-0"> <p class="text-gray-700 mb-4">The study highlights the role of digital tools in healthcare accessibility and efficiency.</p>
+                <a
+                    href="/R-6.pdf"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="text-indigo-600 font-medium hover:underline"
+                >
+                    📄 Read Full Article
+                </a>
+            </div>
+        </div>
+        
+        </div>
+</div>
+
+<script>
+    lucide.createIcons();
+</script>
+
+</body>
+</html>

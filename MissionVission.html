@@ -5,10 +5,8 @@
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>ABHIJYOT INTERNATIONAL JOURNAL</title>
 
-  <!-- Tailwind CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
 
-  <!-- Font Awesome CDN -->
   <link
     rel="stylesheet"
     href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
@@ -32,13 +30,23 @@
     /* Preserve any minor behaviors from original (no visual changes intended) */
     /* Prevent text selection on buttons for a cleaner feel */
     .no-select { -webkit-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none; }
+
+    /* For back to top button visibility */
+    .back-to-top-btn {
+        opacity: 0;
+        visibility: hidden;
+        transition: opacity 0.3s, visibility 0.3s;
+    }
+    .back-to-top-btn.visible {
+        opacity: 1;
+        visibility: visible;
+    }
   </style>
 </head>
 <body class="antialiased">
 
   <div class="relative w-full font-sans">
 
-    <!-- Header Video Section -->
     <div class="relative w-full h-[320px] flex items-center justify-center text-center">
       <video
         class="absolute top-0 left-0 w-full h-full object-cover z-0"
@@ -221,20 +229,92 @@
   </header>
   </div>
 
-  <!-- mission vission section -->
-
   <main id="main-content" class="bg-white py-12 px-6 space-y-20">
         <h1 class="text-4xl font-bold text-center text-[#373757] mb-12">
             Mission & Vision
         </h1>
-        <!-- Sections will be dynamically inserted here by JavaScript -->
+        
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center max-w-7xl mx-auto">
+            <div class="relative overflow-hidden rounded-xl shadow-2xl md:col-span-7 h-96">
+                <img src="i20.png" alt="Our Mission" 
+                     class="w-full h-full object-cover brightness-75 rounded-xl"
+                     onerror="this.onerror=null;this.src='https://placehold.co/1200x800/373757/FFFFFF?text=Our+Mission';"
+                >
+            </div>
+            <div class="flex flex-col justify-center md:col-span-5">
+                <h2 class="text-2xl font-bold text-[#373757]">Our Mission</h2>
+                <p class="mt-2 text-gray-800">We empower researchers, educators, and innovators worldwide with a platform that ensures rapid, ethical, and high-quality academic publishing.</p>
+                <p class="extra-content text-gray-700">Our mission is to accelerate knowledge dissemination while maintaining transparency, fairness, and integrity. We strive to create a collaborative environment for researchers to share innovative ideas and impactful research.</p>
+                <div class="mt-4 flex flex-wrap gap-3">
+                    <button class="view-more-btn px-4 py-1 rounded bg-[#373757] text-white hover:bg-[#2c2c50] transition">View More</button>
+                    <button class="px-4 py-1 rounded bg-gray-100 text-[#373757] hover:bg-gray-200 transition">Explore</button>
+                    <button class="px-4 py-1 rounded bg-[#373757] text-white hover:bg-[#2c2c50] transition">Rate Us</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center max-w-7xl mx-auto">
+            <div class="relative overflow-hidden rounded-xl shadow-2xl md:col-span-5 h-80 md:order-2">
+                <img src="i21.jpg" alt="Our Vision" 
+                     class="w-full h-full object-cover brightness-75 rounded-xl"
+                     onerror="this.onerror=null;this.src='https://placehold.co/1200x800/4a4a6a/FFFFFF?text=Our+Vision';"
+                >
+            </div>
+            <div class="flex flex-col justify-center md:col-span-7 md:order-1">
+                <h2 class="text-2xl font-bold text-[#373757]">Our Vision</h2>
+                <p class="mt-2 text-gray-800">To become a globally recognized academic platform that fosters knowledge exchange, innovation, and lifelong learning.</p>
+                <p class="extra-content text-gray-700">We envision a world where research reaches every corner of the globe, enabling scholars to collaborate across disciplines and contribute to a brighter, informed future.</p>
+                <div class="mt-4 flex flex-wrap gap-3">
+                    <button class="view-more-btn px-4 py-1 rounded bg-[#373757] text-white hover:bg-[#2c2c50] transition">View More</button>
+                    <button class="px-4 py-1 rounded bg-gray-100 text-[#373757] hover:bg-gray-200 transition">Comment</button>
+                    <button class="px-4 py-1 rounded bg-gray-100 text-[#373757] hover:bg-gray-200 transition">Explore</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center max-w-7xl mx-auto">
+            <div class="relative overflow-hidden rounded-xl shadow-2xl md:col-span-7 h-72">
+                <img src="i22.jpg" alt="Core Values" 
+                     class="w-full h-full object-cover brightness-75 rounded-xl"
+                     onerror="this.onerror=null;this.src='https://placehold.co/1200x800/373757/FFFFFF?text=Core+Values';"
+                >
+            </div>
+            <div class="flex flex-col justify-center md:col-span-5">
+                <h2 class="text-2xl font-bold text-[#373757]">Core Values</h2>
+                <p class="mt-2 text-gray-800">Integrity, collaboration, innovation, and inclusivity guide all our activities.</p>
+                <p class="extra-content text-gray-700">We uphold the highest ethical standards in publishing, encourage collaborative research, embrace innovative ideas, and foster a diverse and inclusive academic community.</p>
+                <div class="mt-4 flex flex-wrap gap-3">
+                    <button class="view-more-btn px-4 py-1 rounded bg-[#373757] text-white hover:bg-[#2c2c50] transition">View More</button>
+                    <button class="px-4 py-1 rounded bg-[#373757] text-white hover:bg-[#2c2c50] transition">Rate Us</button>
+                    <button class="px-4 py-1 rounded bg-gray-100 text-[#373757] hover:bg-gray-200 transition">Explore</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center max-w-7xl mx-auto">
+            <div class="relative overflow-hidden rounded-xl shadow-2xl md:col-span-5 h-96 md:order-2">
+                <img src="i23.jpg" alt="Our Goals" 
+                     class="w-full h-full object-cover brightness-75 rounded-xl"
+                     onerror="this.onerror=null;this.src='https://placehold.co/1200x800/4a4a6a/FFFFFF?text=Our+Goals';"
+                >
+            </div>
+            <div class="flex flex-col justify-center md:col-span-7 md:order-1">
+                <h2 class="text-2xl font-bold text-[#373757]">Our Goals</h2>
+                <p class="mt-2 text-gray-800">To ensure accessible, high-quality research reaches a wide international audience.</p>
+                <p class="extra-content text-gray-700">We aim to continually improve our platform, provide support to researchers, and enhance the visibility and impact of academic work worldwide.</p>
+                <div class="mt-4 flex flex-wrap gap-3">
+                    <button class="view-more-btn px-4 py-1 rounded bg-[#373757] text-white hover:bg-[#2c2c50] transition">View More</button>
+                    <button class="px-4 py-1 rounded bg-gray-100 text-[#373757] hover:bg-gray-200 transition">Comment</button>
+                    <button class="px-4 py-1 rounded bg-gray-100 text-[#373757] hover:bg-gray-200 transition">Explore</button>
+                </div>
+            </div>
+        </div>
     </main>
     
-    <
+    
      <footer class="bg-[#373757] text-white pt-14 pb-8 mt-16 overflow-hidden relative">
         <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10">
             
-            <!-- Brand Section -->
             <div class="md:col-span-2 lg:col-span-1">
                 <h2 class="text-2xl font-bold text-white mb-4">ABHIJYOT INTERNATIONAL JOURNAL</h2>
                 <p class="text-sm leading-relaxed text-gray-300">
@@ -242,7 +322,6 @@
                 </p>
             </div>
 
-            <!-- Quick Links -->
             <div>
                 <h3 class="text-lg font-semibold text-white mb-4">Quick Links</h3>
                 <ul class="space-y-2 text-sm text-gray-300">
@@ -253,7 +332,6 @@
                 </ul>
             </div>
 
-            <!-- Customer Care -->
             <div>
                 <h3 class="text-lg font-semibold text-white mb-4">Customer Care</h3>
                 <ul class="space-y-2 text-sm text-gray-300">
@@ -264,7 +342,6 @@
                 </ul>
             </div>
 
-            <!-- Social Media & Payments -->
             <div>
                 <h3 class="text-lg font-semibold text-white mb-4">Follow Us</h3>
                 <div class="flex space-x-4 mb-6 text-gray-300">
@@ -281,7 +358,6 @@
                 </div>
             </div>
 
-            <!-- Newsletter -->
             <div class="md:col-span-2 lg:col-span-1">
                 <h3 class="text-lg font-semibold text-white mb-4">Stay Connected</h3>
                 <p class="text-sm mb-4 text-gray-300">
@@ -296,18 +372,15 @@
             </div>
         </div>
 
-        <!-- Bottom Bar -->
         <div class="mt-10 border-t border-gray-700 pt-6 text-center text-sm text-gray-400">
             © 2025 ABHIJYOT INTERNATIONAL PUBLICATION. All rights reserved.
         </div>
     </footer>
 
-    <!-- Back to Top Button -->
     <button id="back-to-top" class="back-to-top-btn fixed bottom-6 right-6 bg-[#373757] hover:bg-[#4a4a6a] text-white p-3 rounded-full shadow-lg" aria-label="Back to top">
         <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 7-7 7 7"></path><path d="M12 19V5"></path></svg>
     </button>
 
-  <!-- JavaScript: dropdown hover/click logic and mobile menu behavior -->
   <script>
     (function () {
       // State variables
@@ -335,29 +408,6 @@
         menu.classList.remove('opacity-100','visible','translate-y-0');
         menu.classList.add('opacity-0','invisible','-translate-y-2');
         openDropdownName = null;
-      }
-
-      // Click toggle for dropdowns on small screens
-      function handleDropdownToggleClick(e) {
-        const root = e.currentTarget.closest('.dropdown-item');
-        if (!root) return;
-        const menu = root.querySelector('.dropdown-menu');
-        if (!menu) return;
-        if (window.innerWidth >= 768) return; // desktop handled by hover
-        const isOpen = menu.classList.contains('block');
-        // Close any open dropdowns first
-        document.querySelectorAll('.dropdown-item .dropdown-menu').forEach(m => {
-          m.classList.remove('block');
-          m.classList.add('hidden');
-        });
-
-        if (isOpen) {
-          menu.classList.remove('block');
-          menu.classList.add('hidden');
-        } else {
-          menu.classList.remove('hidden');
-          menu.classList.add('block');
-        }
       }
 
       // Attach hover handlers to desktop dropdown items
@@ -396,26 +446,6 @@
       const mobileMenu = document.getElementById('mobile-menu');
       const mobileIcon = document.getElementById('mobile-menu-icon');
 
-      function closeAll() {
-        // close mobile menu
-        mobileMenu.classList.add('hidden');
-        mobileMenu.classList.remove('block');
-        mobileIcon.className = 'fa-solid fa-bars';
-        mobileMenuOpen = false;
-
-        // close any open dropdown menus
-        document.querySelectorAll('.dropdown-item .dropdown-menu').forEach(m => {
-          m.classList.remove('block');
-          m.classList.add('hidden');
-        });
-
-        // close mobile submenus
-        document.querySelectorAll('.mobile-submenu').forEach(s => s.classList.add('hidden'));
-        document.querySelectorAll('.mobile-collapsible button i').forEach(i => {
-          i.classList.remove('fa-rotate-180');
-        });
-      }
-
       mobileBtn.addEventListener('click', function () {
         mobileMenuOpen = !mobileMenuOpen;
         if (mobileMenuOpen) {
@@ -436,6 +466,10 @@
           const icon = btn.querySelector('i');
           if (!sub) return;
           if (sub.classList.contains('hidden')) {
+            // Close all other open submenus first
+            document.querySelectorAll('.mobile-submenu').forEach(s => s.classList.add('hidden'));
+            document.querySelectorAll('.mobile-collapsible button i').forEach(i => i.classList.remove('fa-rotate-180'));
+
             sub.classList.remove('hidden');
             icon.classList.add('fa-rotate-180');
           } else {
@@ -456,12 +490,14 @@
           mobileMenuOpen = false;
           // hide mobile collapsibles
           document.querySelectorAll('.mobile-submenu').forEach(s => s.classList.add('hidden'));
+          document.querySelectorAll('.mobile-collapsible button i').forEach(i => i.classList.remove('fa-rotate-180'));
         } else {
           // close any desktop-hover dropdowns
           document.querySelectorAll('.dropdown-item .dropdown-menu').forEach(m => {
             m.classList.remove('opacity-100','visible','translate-y-0');
             m.classList.add('opacity-0','invisible','-translate-y-2');
           });
+          document.querySelectorAll('.dropdown-item svg').forEach(svg => svg.classList.remove('rotate-180'));
         }
       });
 
@@ -478,7 +514,7 @@
         }
 
         // if click outside mobile menu and mobile button, close mobile menu
-        if (!target.closest('#mobile-menu') && !target.closest('#mobile-menu-btn') && window.innerWidth < 768) {
+        if (!target.closest('#mobile-menu') && !target.closest('#mobile-menu-btn') && window.innerWidth < 768 && mobileMenuOpen) {
           mobileMenu.classList.add('hidden');
           mobileMenu.classList.remove('block');
           mobileIcon.className = 'fa-solid fa-bars';
@@ -489,149 +525,48 @@
       // Small helper to initialize any dropdown menu elements as hidden on load for mobile
       document.addEventListener('DOMContentLoaded', function () {
         // set dropdown-menu hidden by default on mobile
-        document.querySelectorAll('.dropdown-menu').forEach(m => {
-          if (window.innerWidth < 768) {
-            m.classList.add('hidden');
-          } else {
-            m.classList.remove('hidden');
-          }
-        });
+        if (window.innerWidth < 768) {
+            document.querySelectorAll('.dropdown-menu').forEach(m => {
+                m.classList.add('hidden');
+            });
+        }
       });
     })();
 
-    // Mission visson js 
+    // View More/View Less logic for Mission & Vision sections
+    document.addEventListener('DOMContentLoaded', () => {
+        document.querySelectorAll('.view-more-btn').forEach(button => {
+            button.addEventListener('click', () => {
+                const contentWrapper = button.closest('.flex-col');
+                if (!contentWrapper) return;
 
-     document.addEventListener('DOMContentLoaded', () => {
-            const sections = [
-                {
-                    title: "Our Mission",
-                    desc: "We empower researchers, educators, and innovators worldwide with a platform that ensures rapid, ethical, and high-quality academic publishing.",
-                    query: "mission,academic",
-                    extra: "Our mission is to accelerate knowledge dissemination while maintaining transparency, fairness, and integrity. We strive to create a collaborative environment for researchers to share innovative ideas and impactful research.",
-                    buttons: ["View More", "Explore", "Rate Us"],
-                     image: "i20.png",
-                },
-                {
-                    title: "Our Vision",
-                    desc: "To become a globally recognized academic platform that fosters knowledge exchange, innovation, and lifelong learning.",
-                    query: "vision,education",
-                    extra: "We envision a world where research reaches every corner of the globe, enabling scholars to collaborate across disciplines and contribute to a brighter, informed future.",
-                    buttons: ["View More", "Comment", "Explore"],
-                },
-                {
-                    title: "Core Values",
-                    desc: "Integrity, collaboration, innovation, and inclusivity guide all our activities.",
-                    query: "values,teamwork",
-                    extra: "We uphold the highest ethical standards in publishing, encourage collaborative research, embrace innovative ideas, and foster a diverse and inclusive academic community.",
-                    buttons: ["View More", "Rate Us", "Explore"],
-                },
-                {
-                    title: "Our Goals",
-                    desc: "To ensure accessible, high-quality research reaches a wide international audience.",
-                    query: "goals,success",
-                    extra: "We aim to continually improve our platform, provide support to researchers, and enhance the visibility and impact of academic work worldwide.",
-                    buttons: ["View More", "Comment", "Explore"],
-                },
-                {
-                    title: "Our Philosophy",
-                    desc: "Education and research should empower humanity, drive innovation, and foster global collaboration.",
-                    query: "philosophy,learning",
-                    extra: "Our philosophy emphasizes openness, creativity, and ethical academic conduct to cultivate a community of lifelong learners and knowledge sharers.",
-                    buttons: ["View More", "Explore", "Rate Us"],
-                },
-                {
-                    title: "Achievements",
-                    desc: "We have published numerous high-impact articles and collaborated with leading universities globally.",
-                    query: "achievement,success",
-                    extra: "Our achievements include international conferences, workshops, and research collaborations that have advanced knowledge in multiple disciplines.",
-                    buttons: ["View More", "Comment", "Explore"],
-                },
-                {
-                    title: "Future Plans",
-                    desc: "Expanding outreach and adopting innovative technologies to enhance the research publication experience.",
-                    query: "future,innovation",
-                    extra: "We plan to implement AI-assisted reviews, open-access repositories, and virtual collaboration tools for researchers worldwide.",
-                    buttons: ["View More", "Rate Us", "Explore"],
-                },
-            ];
-
-            const mainContent = document.getElementById('main-content');
-
-            sections.forEach((section, index) => {
-                const isEven = index % 2 === 0;
-                const imgColSpan = isEven ? 7 : 5;
-                const textColSpan = 12 - imgColSpan;
-                const imgHeight = index % 3 === 0 ? "h-96" : index % 3 === 1 ? "h-80" : "h-72";
-                const imageOrder = !isEven ? "md:order-2" : "";
-                const textOrder = !isEven ? "md:order-1" : "";
+                const extraContent = contentWrapper.querySelector('.extra-content');
+                if (!extraContent) return;
                 
-                // Use placeholder images as a fallback for Unsplash
-                const imageUrl = `https://placehold.co/1200x800/${isEven ? '373757' : '4a4a6a'}/FFFFFF?text=${encodeURIComponent(section.title)}`;
-
-                let buttonsHTML = '';
-                section.buttons.forEach(btnText => {
-                    const isPrimary = btnText === "View More" || btnText === "Rate Us";
-                    const buttonClass = isPrimary 
-                        ? "bg-[#373757] text-white hover:bg-[#2c2c50] transition"
-                        : "bg-gray-100 text-[#373757] hover:bg-gray-200 transition";
-                    const buttonTypeClass = isPrimary && btnText === "View More" ? "view-more-btn" : "";
-                    buttonsHTML += `<button class="${buttonTypeClass} px-4 py-1 rounded ${buttonClass}">${btnText}</button>`;
-                });
-
-                const sectionHTML = `
-                    <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center max-w-7xl mx-auto">
-                        <div class="relative overflow-hidden rounded-xl shadow-2xl md:col-span-${imgColSpan} ${imgHeight} ${imageOrder}">
-                            <img src="${imageUrl}" alt="${section.title}" class="w-full h-full object-cover brightness-75 rounded-xl">
-                        </div>
-                        <div class="flex flex-col justify-center md:col-span-${textColSpan} ${textOrder}">
-                            <h2 class="text-2xl font-bold text-[#373757]">${section.title}</h2>
-                            <p class="mt-2 text-gray-800">${section.desc}</p>
-                            ${section.extra ? `<p class="extra-content text-gray-700">${section.extra}</p>` : ''}
-                            <div class="mt-4 flex flex-wrap gap-3">${buttonsHTML}</div>
-                        </div>
-                    </div>
-                `;
-                mainContent.innerHTML += sectionHTML;
-            });
-
-            // Add event listeners after all sections are rendered
-            document.querySelectorAll('.view-more-btn').forEach(button => {
-                button.addEventListener('click', () => {
-                    const contentWrapper = button.closest('.flex-col');
-                    if (!contentWrapper) return;
-
-                    const extraContent = contentWrapper.querySelector('.extra-content');
-                    if (!extraContent) return;
-                    
-                    const isShown = extraContent.classList.toggle('show');
-                    button.textContent = isShown ? 'View Less' : 'View More';
-                });
+                const isShown = extraContent.classList.toggle('show');
+                button.textContent = isShown ? 'View Less' : 'View More';
             });
         });
 
-         // Footer
-            document.addEventListener('DOMContentLoaded', function () {
-            const backToTopButton = document.getElementById('back-to-top');
+         // Footer and Back to Top Button Logic
+        const backToTopButton = document.getElementById('back-to-top');
 
-            // Show or hide the button based on scroll position
-            const handleScroll = () => {
-                if (window.scrollY > 300) {
-                    backToTopButton.classList.add('visible');
-                } else {
-                    backToTopButton.classList.remove('visible');
-                }
-            };
+        // Show or hide the button based on scroll position
+        const handleScroll = () => {
+            if (window.scrollY > 300) {
+                backToTopButton.classList.add('visible');
+            } else {
+                backToTopButton.classList.remove('visible');
+            }
+        };
 
-            window.addEventListener('scroll', handleScroll);
+        window.addEventListener('scroll', handleScroll);
 
-            // Scroll to top when the button is clicked
-            backToTopButton.addEventListener('click', () => {
-                window.scrollTo({ top: 0, behavior: 'smooth' });
-            });
+        // Scroll to top when the button is clicked
+        backToTopButton.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
         });
-
-
-
+    });
   </script>
 </body>
 </html>
